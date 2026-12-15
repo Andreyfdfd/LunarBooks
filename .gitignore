@@ -1,0 +1,11 @@
+.dart_tool/
+build/
+.flutter-plugins*
+**/assets/local_music_moon.png
+**/assets/lunar-cat.svg
+*.db
+*.apk
+*.exe
+*.jks
+*.keystore
+local.properties

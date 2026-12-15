@@ -1,0 +1,35 @@
+name: lunar_books
+description: Offline Lunar reader
+publish_to: none
+version: 0.3.0-dev.1+1
+environment:
+  sdk: ^3.10.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  books_core:
+    path: ../../packages/books_core
+  books_storage:
+    path: ../../packages/books_storage
+  books_formats:
+    path: ../../packages/books_formats
+  file_picker: ^10.3.8
+  path_provider: ^2.1.5
+  flutter_svg: ^2.2.3
+  sqflite: ^2.4.2
+  sqlite3_flutter_libs: ^0.5.39
+  url_launcher: ^6.3.2
+  media_kit: ^1.2.0
+  media_kit_libs_audio: ^1.0.6
+  pdfx: ^2.9.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/local_music_moon.png
+    - assets/lunar-cat.svg

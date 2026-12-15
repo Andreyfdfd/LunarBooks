@@ -1,17 +1,17 @@
 # Lunar Books — master roadmap
-Status: planning complete; implementation pending. Read AGENTS.md and docs/ARCHITECTURE.md first. All unchecked items are work, not claims of implementation.
+Status: in progress. Checkpoint on feature/offline-reader. Flutter 3.50.3, domain and TXT/FB2/EPUB parser tests passed on Linux. Next: SQLite import and reader UI. No platform builds. Read AGENTS.md and docs/ARCHITECTURE.md first. All unchecked items are work, not claims of implementation.
 
 ## Mission and constraints
 Local-first book and audiobook library for Windows x64 and Android, equal first-class targets. Independent indie Lunar ecosystem product, no mandatory subscription, account, cloud or telemetry. Russian and English UI, system language default and manual override. Preserve user files and privacy. Prefer reliability, speed, simplicity and accessibility over decorative complexity.
 
 ## 0.1 Foundation
-- [ ] Inspect existing repository and sibling MusicLocal standards: AGENTS.md, docs/lunar-flow/design-system.md, musiclocal/design_tokens.json, Android contracts and approved assets. Check lowercase agents.md in other sibling repositories if useful.
+- [x] Inspect existing repository and sibling MusicLocal standards: AGENTS.md, docs/lunar-flow/design-system.md, musiclocal/design_tokens.json, Android contracts and approved assets. Check lowercase agents.md in other sibling repositories if useful.
 - [ ] Validate Flutter/Dart as provisional stack against Windows/Android PDF, audio, file access, accessibility, packaging and dependency licenses. Document ADR and pin compatible versions; change stack only with evidence.
 - [ ] Create shared pure Dart domain core, storage and format packages, adaptive app and platform adapters; keep platform code behind interfaces.
 - [ ] Define Book, Edition, Author, Series, Locator, ReadingProgress, Bookmark, Annotation, AudioProgress, Collection and repository contracts. Stable IDs and format-specific locators independent of display pagination.
 - [ ] SQLite transactional migrations, separate test profiles, fixture data, atomic writes, background tasks and cancellation. Explicit backup/restore with versioned manifest.
 - [ ] Add README RU/EN, development instructions, gitignore, dependency lockfiles, license decision record, CI for Windows and Android, formatting/lint/unit/integration tests. Do not invent a license on owner's behalf.
-- [ ] Work on feature branch; keep main stable. PowerShell scripts show progress, counts or activity for long stages.
+- [x] Work on feature branch; keep main stable. PowerShell scripts show progress, counts or activity for long stages.
 
 ## 0.2 Library
 - [ ] Import individual files and directories where platform permits; Android SAF persistent permissions, Windows file picker. Handle revoked permissions, moved/missing files and removable storage.

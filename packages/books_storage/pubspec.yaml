@@ -1,0 +1,15 @@
+name: books_storage
+publish_to: none
+environment:
+  sdk: ^3.10.0
+dev_dependencies:
+  test: ^1.26.0
+dependencies:
+  crypto: ^3.0.6
+  path: ^1.9.1
+  sqflite_common_ffi: ^2.3.6
+  sqlite3: ^2.9.0
+  books_core:
+    path: ../books_core
+  books_formats:
+    path: ../books_formats

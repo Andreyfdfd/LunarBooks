@@ -1,0 +1,13 @@
+name: books_formats
+publish_to: none
+environment:
+  sdk: ^3.10.0
+dev_dependencies:
+  test: ^1.26.0
+dependencies:
+  archive: ^4.0.7
+  xml: ^6.6.1
+  enough_convert: ^1.6.0
+  path: ^1.9.1
+  books_core:
+    path: ../books_core
