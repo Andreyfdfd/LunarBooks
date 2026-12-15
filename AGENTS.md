@@ -1,0 +1,11 @@
+# Lunar Books
+- Windows and Android are equal targets. Keep domain logic independent of UI and platform APIs.
+- Preserve original book/audio files; use isolated test profiles, synthetic fixtures, transactional migrations and explicit exports.
+- Keep main stable; use feature branches for implementation. Never commit user libraries, credentials, backups or installers.
+- Follow the approved MusicLocal [design system](https://github.com/Andreyfdfd/MusicLocal/blob/main/docs/lunar-flow/design-system.md) and [tokens](https://github.com/Andreyfdfd/MusicLocal/blob/main/musiclocal/design_tokens.json). Preserve original moon and Lunar Cat; verify asset provenance and license before copying. Do not substitute generated mascots.
+- Respect reduced motion, accessibility, Russian and English localization, offline operation and platform file permissions.
+- Protect the Danilka dedication Easter egg on both platforms; never remove without owner approval.
+- Test parsers against malformed input, archive traversal, decompression limits and untrusted HTML. Disable remote content and scripts by default.
+- Use only authorized provider interfaces; do not bypass DRM. No mandatory account or telemetry.
+- Report actual test/build results, blockers and active processes. PowerShell scripts must show progress.
+- Deliver Windows installer and Android APK only after platform smoke tests; keep checksums and release notes.
