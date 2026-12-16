@@ -17,3 +17,7 @@
 - Перед публикацией сборок проведи аудит зависимостей, ресурсов и транзитивных лицензий. Соблюдай GPL/LGPL и иные применимые условия, предоставляй соответствующие исходники и уведомления, когда это требуется. MIT собственного кода не означает MIT всей сборки. Не объявляй релиз готовым до выполнения этих обязанностей.
 - Lunar Live Validation: резервирование, изолированные тесты, прогресс PowerShell, откат при провале и автоматический запуск приложения после успешных проверок для визуальной приёмки (где применимо).
 - Стандарт действует только для MusicLocal, LunarDownloader, LunarConverter, LunarShell, Lunar-Web, LunarBooks и будущих явно утверждённых продуктов Lunar; не распространяй его на независимые проекты.
+
+
+## Product-specific launcher identity (owner requirement)
+Lunar Books must use a distinct open-book launcher icon, not the Music Local moon. Use Lunar yellow #FFDF00 on dark #111114, simple recognizable geometry, no unnecessary detail. Android adaptive foreground/background and monochrome themed icon; verify circular and rounded-square masks and small sizes. Apply the same book identity to Windows packaging where applicable. Keep original moon inside the app as shared branding and preserve Lunar Cat and Danilka dedication. Do not modify Music Local assets or launcher. Verify installed icons on both platforms before marking complete.
