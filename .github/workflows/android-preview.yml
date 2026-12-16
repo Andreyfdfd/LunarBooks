@@ -1,0 +1,55 @@
+name: Android preview
+on:
+  push:
+    branches: [feature/offline-reader]
+    paths:
+      - '.github/workflows/android-preview.yml'
+      - 'apps/lunar_books/lib/**'
+      - 'apps/lunar_books/android/**'
+      - 'apps/lunar_books/pubspec.*'
+      - 'packages/**'
+      - 'tool/brand.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+      - name: Prepare verified artwork and dependencies
+        run: |
+          python3 tool/brand.py
+          cd apps/lunar_books
+          flutter pub get --enforce-lockfile
+      - name: Build internal arm64 APK
+        working-directory: apps/lunar_books
+        run: |
+          flutter build apk --debug --no-pub --target-platform android-arm64
+          mkdir -p preview
+          cp build/app/outputs/flutter-apk/app-debug.apk preview/LunarBooks-arm64-debug.apk
+          cd preview
+          sha256sum *.apk > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LunarBooks-Android-arm64-debug
+          path: apps/lunar_books/preview/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Tests
+        run: |
+          for package in packages/books_*; do
+            (cd "$package" && dart pub get --enforce-lockfile && dart test)
+          done
+          cd apps/lunar_books
+          flutter test --no-pub
+
