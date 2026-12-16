@@ -2,6 +2,7 @@
 Status: Android preview in development on feature/offline-reader. Platform smoke tests and public release pending.
 
 ### Tested increments (Linux host, Flutter 3.50.3)
+- [x] Build internal ARM64 Android debug APK, verify local signature and upload separate CI artifact. See [preview notes](docs/ANDROID_PREVIEW.md). Device tests pending.
 - [x] Domain records and stable locators. SQLite profile, staged streaming imports, deduplication, cancellation, notes, metadata overrides and versioned personal-data restore for identical files.
 - [x] TXT encodings and inert FB2 / EPUB text extraction with synthetic parser tests.
 - [x] Widget tests for compact Russian and wide English layouts, opening a book, advancing a page, persisting a bookmark and revealing the protected Lunar Cat dedication.
