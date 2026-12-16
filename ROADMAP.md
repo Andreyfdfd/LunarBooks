@@ -1,5 +1,11 @@
 # Lunar Books — master roadmap
-Status: in progress. Checkpoint on feature/offline-reader. Flutter 3.50.3, domain and TXT/FB2/EPUB parser tests passed on Linux. Next: SQLite import and reader UI. No platform builds. Read AGENTS.md and docs/ARCHITECTURE.md first. All unchecked items are work, not claims of implementation.
+Status: Android preview in development on feature/offline-reader. Platform smoke tests and public release pending.
+
+### Tested increments (Linux host, Flutter 3.50.3)
+- [x] Domain records and stable locators. SQLite profile, staged streaming imports, deduplication, cancellation, notes, metadata overrides and versioned personal-data restore for identical files.
+- [x] TXT encodings and inert FB2 / EPUB text extraction with synthetic parser tests.
+- [x] Widget tests for compact Russian and wide English layouts, opening a book, advancing a page, persisting a bookmark and revealing the protected Lunar Cat dedication.
+- [ ] Verify file picking, reading, audio, PDF, lifecycle and accessibility on physical Android and Windows targets. Confirm rights before public distribution.
 
 ## Mission and constraints
 Local-first book and audiobook library for Windows x64 and Android, equal first-class targets. Independent indie Lunar ecosystem product, no mandatory subscription, account, cloud or telemetry. Russian and English UI, system language default and manual override. Preserve user files and privacy. Prefer reliability, speed, simplicity and accessibility over decorative complexity.

@@ -19,3 +19,7 @@ for name, digest in {
     if hashlib.sha256(data).hexdigest() != digest:
         raise ValueError(name)
     (target / name).write_bytes(data)
+    if name.endswith(".png"):
+        res = target.parent / "android/app/src/main/res/drawable-nodpi"
+        res.mkdir(parents=True, exist_ok=True)
+        (res / name).write_bytes(data)

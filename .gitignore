@@ -9,3 +9,6 @@ build/
 *.jks
 *.keystore
 local.properties
+
+**/drawable-nodpi/local_music_moon.png
+**/mipmap-*/ic_launcher.png
