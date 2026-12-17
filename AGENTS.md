@@ -21,3 +21,7 @@
 
 ## Product-specific launcher identity (owner requirement)
 Lunar Books must use a distinct open-book launcher icon, not the Music Local moon. Use Lunar yellow #FFDF00 on dark #111114, simple recognizable geometry, no unnecessary detail. Android adaptive foreground/background and monochrome themed icon; verify circular and rounded-square masks and small sizes. Apply the same book identity to Windows packaging where applicable. Keep original moon inside the app as shared branding and preserve Lunar Cat and Danilka dedication. Do not modify Music Local assets or launcher. Verify installed icons on both platforms before marking complete.
+
+## Lunar Cat — обязательный стандарт экосистемы (2026-12-17)
+
+- Оригинальный Lunar Cat обязателен во всех приложениях Lunar, существующих и будущих. Использовать утверждённый оригинальный ресурс после проверки происхождения и лицензии, не заменять сгенерированным аналогом. Интегрировать в подходящий контекст без помех основной работе, с учётом доступности и reduced motion. Сохранять утверждённые пасхалки и уникальную иконку продукта. Для сайтов применять в рамках утверждённой визуальной концепции. Реализация при следующем подходящем этапе, не блокировать текущую разработку.
